@@ -123,7 +123,7 @@ LOG_TERMINALE = True
 LOG_CSV = True
 OGGETTO_DA_SEGUIRE = 'person'
 
-DIR_MODELLI = '/var/www/html/all_models'
+DIR_MODELLI = './modelli'
 MODELLO = 'mobilenet_ssd_v2_coco_quant_postprocess.tflite'
 MODELLO_EDGETPU = 'mobilenet_ssd_v2_coco_quant_postprocess_edgetpu.tflite'
 ETICHETTE = 'coco_labels.txt'
